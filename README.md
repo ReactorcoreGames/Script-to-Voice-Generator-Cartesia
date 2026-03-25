@@ -1,12 +1,20 @@
+
+![s3 promo txt](https://github.com/user-attachments/assets/3ec81205-e7fd-4408-8b64-e156576098ac)
+
 # Script to Voice Generator — Cartesia Sonic-3
 
 Welcome to any script writing author out there!
 
 Convert formatted script files into fully voiced audio using **Cartesia Sonic-3** — a high-quality cloud text-to-speech engine with expressive voices, an emotion system, and native laughter generation.
 
+**Get it here:** https://reactorcore.itch.io/script-to-voice-generator-cartesia
+
 **Made by Reactorcore** — https://linktr.ee/reactorcore
 
 ---
+
+<img width="1920" height="1020" alt="stvg sonic3 screenshot (1)" src="https://github.com/user-attachments/assets/252a50e9-f786-4f48-8576-7fc307898992" />
+
 
 ## What It Does
 
